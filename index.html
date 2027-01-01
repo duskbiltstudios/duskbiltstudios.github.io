@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DuskBilt Studios</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Arial, sans-serif;
+        color: white;
+        background: radial-gradient(
+            ellipse at top,
+            #25143d,
+            #09070f 70%
+        );
+    }
+
+    header {
+        padding: 70px 20px 40px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: clamp(30px, 7vw, 52px);
+        letter-spacing: 3px;
+    }
+
+    header p {
+        color: #b4a9c4;
+    }
+
+    main {
+        max-width: 800px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .game {
+        padding: 50px 25px;
+        text-align: center;
+        background: #160f24;
+        border: 1px solid #362746;
+        border-radius: 20px;
+    }
+
+    .orb {
+        width: 90px;
+        height: 90px;
+        margin: 0 auto 36px;
+        border-radius: 50%;
+        background: radial-gradient(
+            circle at 35% 35%,
+            #fff9dc,
+            #ffb347 45%,
+            #ff6300
+        );
+        box-shadow:
+            0 0 35px #ff8500,
+            0 0 90px #a83d2455;
+    }
+
+    .game h2 {
+        font-size: 36px;
+    }
+
+    .game p {
+        color: #d1c7df;
+        line-height: 1.7;
+    }
+
+    .status {
+        color: #ffb347;
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    footer {
+        padding: 50px 20px;
+        color: #a79bb7;
+        text-align: center;
+        font-size: 13px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="studio-logo.png"
+         alt="DuskBilt Studios logo"
+         style="width: 140px; max-width: 70%; height: auto;">
+
+    <h1>DuskBilt Studios</h1>
+    <p>Independent game development</p>
+</header>
+
+<main>
+    <section class="game">
+        <div class="orb" aria-hidden="true"></div>
+
+        <h2>OrbiLite</h2>
+        <p>
+            Keep your light alive.
+            Navigate dangerous crystal caverns
+            and challenge your personal best.
+        </p>
+
+        <span class="status">
+            In development for Android
+        </span>
+    </section>
+</main>
+
+<footer>
+    &copy; 2026 DuskBilt Studios.
+    All rights reserved.
+</footer>
+
+</body>
+</html>
